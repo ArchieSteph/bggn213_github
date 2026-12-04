@@ -20,9 +20,9 @@ Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lis
 
 Class 13: [Git Play](Class13/test)
 
-Class 15: [Essential UNIX for Bioinformaics](Class15/Class15)
+Class 15: [Essential UNIX for Bioinformaics](Class15/class15)
 
-Class 17: [Genome informatics and high throughput sequencing review](Class17/Class17)
+Class 17: [Genome informatics and high throughput sequencing review](Class17/class17.html)
 
 Class 18: [Investigating pertussis resurgence mini project](Class18/Class18)
 
