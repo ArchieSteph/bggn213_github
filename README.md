@@ -14,11 +14,11 @@ Class 9: [Structural Bioinfo pt.1](Class09/Class09)
 
 Class 10: [Halloween Candy Mini-Project](Class10/Class10)
 
-Class 11: [AlphaFold and Structural Prediction pt.2](Class11/Class11)
+Class 11: [AlphaFold and Structural Prediction pt.2](Class11/class11)
 
-Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/Class12)
+Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/class12)
 
-Class 13: [Git Play](Class13/Class13)
+Class 13: [Git Play](Class13/class13)
 
 Class 15: [Essential UNIX for Bioinformaics](Class15/Class15)
 
