@@ -1,5 +1,5 @@
 # Class 05: Data Viz with ggplot
-Kayden (200477712)
+Kayden
 
 - [Background](#background)
   - [Comparing base graphics with
