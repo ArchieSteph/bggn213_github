@@ -18,7 +18,7 @@ Class 11: [AlphaFold and Structural Prediction pt.2](Class11/class11)
 
 Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/class12)
 
-Class 13: [Git Play](Class13/class13)
+Class 13: [Git Play](Class13/test)
 
 Class 15: [Essential UNIX for Bioinformaics](Class15/Class15)
 
