@@ -8,10 +8,22 @@ Class 6: [R Functions, CRAN and Bioconductor](Class06/Class06)
 
 Class 7: [Machine Learning pt.1](Class07/Class07)
 
-Class 8: [Machine Learning pt.2](Class08/Class08)
+Class 8: [Breast Cancer Mini Project](Class08/Class08)
 
-Class 9: [Machine Learning pt.3](Class09/Class09)
+Class 9: [Structural Bioinfo pt.1](Class09/Class09)
 
-Class 10: [Machine Learning pt.4](Class10/Class10)
+Class 10: [Halloween Candy Mini-Project](Class10/Class10)
+
+Class 11: [AlphaFold and Structural Prediction pt.2](Class11/Class11)
+
+Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/Class12)
+
+Class 13: [Git Play](Class13/Class13)
+
+Class 15: [Essential UNIX for Bioinformaics](Class15/Class15)
+
+Class 17: [Genome informatics and high throughput sequencing review](Class17/Class17)
+
+Class 18: [Investigating pertussis resurgence mini project](Class18/Class18)
 
 

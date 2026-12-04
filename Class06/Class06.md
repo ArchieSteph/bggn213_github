@@ -88,12 +88,12 @@ Let’s make a random di-nucleotide sequence:
 sample(x=c("A","T","C","G"), size=100, replace=TRUE)
 ```
 
-      [1] "G" "C" "T" "T" "C" "A" "A" "G" "G" "T" "G" "A" "C" "A" "G" "T" "G" "G"
-     [19] "G" "T" "A" "G" "T" "T" "G" "A" "T" "G" "G" "G" "C" "G" "T" "G" "T" "C"
-     [37] "C" "A" "C" "A" "C" "A" "C" "C" "G" "C" "A" "T" "C" "C" "C" "G" "A" "C"
-     [55] "T" "G" "G" "A" "A" "A" "C" "T" "C" "C" "A" "C" "T" "T" "A" "A" "G" "C"
-     [73] "C" "T" "C" "C" "A" "T" "C" "A" "G" "G" "A" "T" "C" "C" "C" "T" "A" "G"
-     [91] "C" "A" "A" "T" "G" "G" "T" "T" "C" "C"
+      [1] "G" "G" "A" "G" "T" "A" "A" "A" "A" "G" "T" "T" "G" "A" "C" "T" "T" "T"
+     [19] "T" "C" "G" "C" "A" "G" "A" "C" "A" "C" "C" "C" "G" "T" "A" "G" "G" "C"
+     [37] "C" "T" "G" "T" "A" "T" "G" "C" "T" "T" "G" "T" "T" "A" "T" "A" "C" "G"
+     [55] "G" "T" "C" "A" "T" "A" "A" "T" "T" "T" "C" "T" "T" "T" "G" "G" "A" "C"
+     [73] "A" "T" "C" "A" "G" "C" "C" "C" "T" "G" "A" "C" "C" "C" "T" "T" "C" "G"
+     [91] "T" "C" "G" "A" "A" "T" "G" "G" "T" "C"
 
 This is our working “snipet” of code that does what we want so lets make
 it a function.
@@ -109,7 +109,7 @@ x <- generate_dna(6)
 x
 ```
 
-    [1] "G" "T" "T" "C" "G" "C"
+    [1] "A" "T" "T" "A" "T" "A"
 
 ### Optional Format Switch
 
@@ -126,7 +126,7 @@ A base R function that might help us here s `paste()`
 paste(generate_dna(3), collapse = "")
 ```
 
-    [1] "ACT"
+    [1] "TGG"
 
 ``` r
 generate_dna <- function(seqlength=25){
@@ -136,7 +136,7 @@ generate_dna <- function(seqlength=25){
 generate_dna()
 ```
 
-    [1] "TCGACCATGGAATTGCACCGCACAG"
+    [1] "ACTGCCACCAAGTGTTCGTTGGCGT"
 
 We want to allow the user to pick the format, for this we can use a
 TRUE/FALSE kind of input argument…
@@ -160,7 +160,7 @@ generate_dna(6, fasta=TRUE)
 
     Hello...... is it me your looking for...
 
-    [1] "CGGTGG"
+    [1] "TGAAAA"
 
 ``` r
 x <- generate_dna(6, fasta=TRUE)
@@ -172,7 +172,7 @@ x <- generate_dna(6, fasta=TRUE)
 x
 ```
 
-    [1] "AGGCTA"
+    [1] "TCGTAG"
 
 We want FASTA format like the rest of the world uses.
 
@@ -197,7 +197,7 @@ x <- generate_dna(6)
 ```
 
     >len6
-    AGCTAA
+    TCAGAC
 
 > Q. Write a function called `generate_protein()` that makes random
 > peptide sequences of a user specified length in FASTA format?
@@ -225,7 +225,7 @@ x <- generate_protein()
 ```
 
     >len100
-    IVMMEQYLHSKQPVMRWFYRYYTGARWVCHCCCFWAMYCYQGVMWVFRSPYDCRVCYFIPFWILDSVHGRSCIVEKGGECPADAVPDADLHHGCFTLRQY
+    EREHIHMSLEWNVENGVSHDQCMDQHKTPNFPNLYIRYLQMIAFYTMWINRNHTFKCDDGHNTRKSYFWNHEDPMGNAFWGCVKNMPDLECPWVLQQVQW
 
 ## Generate Protein
 
@@ -239,21 +239,21 @@ for (x in 6:13) {
 ```
 
     >len6
-    VAHGIH
+    GHWWFI
     >len7
-    ACMQTYN
+    IHFEDYV
     >len8
-    HYDDYGGH
+    DRPAAMLV
     >len9
-    ASHHEFFPI
+    TANHIPECF
     >len10
-    AEMFRHIIDA
+    HQQQRVAVIG
     >len11
-    QTPTRPARFYE
+    HTFKYFRLTTY
     >len12
-    WLPEYDSSNIPL
+    MTYMDPVIIERY
     >len13
-    PPSHMQTYQVGDF
+    ESMYVAIYPAYFD
 
 Another very R specific way to do this is with the `sapply()` function:
 
@@ -262,21 +262,21 @@ x <- sapply(6:13, generate_protein)
 ```
 
     >len6
-    SINFIG
+    HVRSEH
     >len7
-    RIKKCGA
+    KGFFKEI
     >len8
-    GDNDYKFN
+    QLCWYHSL
     >len9
-    DYLDCRPEK
+    RTVHRYNDN
     >len10
-    SDEDRANGTD
+    GHCHRKQTGP
     >len11
-    GGMHSNTYGYI
+    SLIWSSHCTRD
     >len12
-    CWGLLRGMPASV
+    MITNQNGRSSVG
     >len13
-    YGTPERQQNCMQD
+    DPARQGPTKETDK
 
 > Q. Are these sequences unique in Nature? To test this we will BLASTp
 > all of them against the NR database.

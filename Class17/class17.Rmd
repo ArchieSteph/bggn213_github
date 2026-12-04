@@ -1,0 +1,74 @@
+---
+title: "Class 17"
+author: "Kayden"
+date: "2026-11-27"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Section 1 Porportion og G/G in a population
+
+DOwnloaded a CSV file from Ensemble < https://grch37.ensembl.org/Homo_sapiens/Variation/Sample?db=core;r=17:38050848-38051848;v=rs8067378;vdb=variation;vf=924687426#373531_tablePanel >
+
+Here we read this CSV file:
+
+```{r}
+mxl <-  read.csv("373531-SampleGenotypes-Homo_sapiens_Variation_Sample_rs8067378.csv")
+head(mxl )
+```
+
+```{r}
+table(mxl$Genotype..forward.strand.)
+```
+
+```{r}
+table(mxl$Genotype..forward.strand.)/nrow(mxl)*100
+```
+
+Now let's look at a different population. I picked the GBR population, and find proportion of G/G
+
+```{r}
+gbr <-  read.csv("373522-SampleGenotypes-Homo_sapiens_Variation_Sample_rs8067378.csv")
+round(table(gbr$Genotype..forward.strand.)/nrow(gbr)*100, 2)
+```
+
+This varient that is associated with childhood asthma is more frequent in the GBR popuation than the MKL population. Let's now dig into this further.
+
+## Section 4: Population Scale Analysis
+
+> Q13: Read this file into R and determine the sample size for each genotype and their
+corresponding median expression levels for each of these genotypes. Hint: The read.table(),
+summary() and boxplot() functions will likely be useful here. There is an example R script
+online to be used ONLY if you are struggling in vein. Note that you can find the medium value
+from saving the output of the boxplot() function to an R object and examining this object.
+There is also the medium() and summary() function that you can use to check your
+understanding.
+
+```{r}
+expr <- read.table("rs8067378_ENSG00000172057.6.txt")
+head(expr)
+nrow(expr)
+table(expr$geno)
+```
+```{r}
+library(ggplot2)
+```
+
+Let's make a boxplot
+
+```{r}
+ggplot(expr) +
+  aes(geno, exp, fill=geno) +
+  geom_boxplot(notch=T)
+```
+
+> Q14: Generate a boxplot with a box per genotype, what could you infer from the relative
+expression value between A/A and G/G displayed in this plot? Does the SNP effect the
+expression of ORMDL3? Hint: An example boxplot is provided overleaf – yours does not need
+to be as polished as this one.
+
+Median ORMDL3 expression was highest in A/A (31), intermediate in A/G (25), and lowest in G/G (20). This suggests that each additional G allele at rs8067378 is associated with lower ORMDL3 expression, and has the potential to affect its expression. However, additional evidence might be needed for its actual effect.
+
