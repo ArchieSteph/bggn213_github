@@ -1,0 +1,6 @@
+---
+title: "RNASeq with AI help"
+format: html
+---
+
+Read some CSV files
